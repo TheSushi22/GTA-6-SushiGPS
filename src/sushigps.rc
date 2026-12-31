@@ -1,0 +1,31 @@
+// The voices of the spoken directions, Calm, Dry and Vice: see voice.cpp. 10 is RT_RCDATA.
+101 10 "../assets/calm.voice"
+102 10 "../assets/dry.voice"
+103 10 "../assets/vice.voice"
+
+// What Windows shows in the DLL's properties. Keep the version as CMakeLists.txt has it.
+#include <winver.h>
+1 VERSIONINFO
+FILEVERSION 1,4,1,0
+PRODUCTVERSION 1,4,1,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Sushi"
+            VALUE "FileDescription", "Sushi GPS"
+            VALUE "ProductName", "Sushi GPS"
+            VALUE "FileVersion", "1.4.1"
+            VALUE "ProductVersion", "1.4.1"
+            VALUE "OriginalFilename", "SushiGPS.dll"
+            VALUE "LegalCopyright", "(c) 2026 Sushi. Based on x3GPS, (c) 2026 Alexr03. MIT licence"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
